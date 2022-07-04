@@ -1,0 +1,44 @@
+.upper-quad {
+  border: 1px solid #dbdbdb !important;
+  margin: 10px;
+  padding: 10px;
+  background-color: #ffffff;
+}
+
+.row-details {
+  display: flex;
+  flex-direction: row;
+}
+
+.stack-display {
+  margin-right: 4rem !important;
+}
+.stack2-display {
+  margin-top: 1rem;
+}
+
+.disabled {
+  display: flex;
+  flex-direction: row;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.breadcrum {
+  margin-left: 12px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+.clusterOverview {
+  color: inherit;
+}
+.link {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+}
+
+ .editButton{
+    margin: 0rem !important;
+    margin-top: -0.6rem !important;
+ }

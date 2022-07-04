@@ -1,0 +1,114 @@
+
+{
+    "clusterType": [
+        {
+            "id": 1,
+            "type": "Technical Model Year Cluster"
+        },
+        {
+            "id": 2,
+            "type": "Market Cluster"
+        }
+    ],
+    "timeSpan": [
+        {
+            "id": 1,
+            "span": "January - June 2022"
+        },
+        {
+            "id": 2,
+            "span": "July - December 2022"
+        },
+		{
+            "id": 3,
+            "span": "January - June 2023"
+        },
+		{
+            "id": 4,
+            "span": "July - December 2023"
+        },
+		{
+            "id": 5,
+            "span": "January - June 2024"
+        },
+		{
+            "id": 6,
+            "span": "July - December 2024"
+        },
+		{
+            "id": 7,
+            "span": "January - June 2025"
+        },
+		{
+            "id": 8,
+            "span": "July - December 2025"
+        },
+		{
+            "id": 9,
+            "span": "January - June 2026"
+        },
+		{
+            "id": 10,
+            "span": "July - December 2026"
+        },
+		{
+            "id": 11,
+            "span": "January - June 2027"
+        },
+		{
+            "id": 12,
+            "span": "July - December 2027"
+        },
+		{
+            "id": 13,
+            "span": "January - June 2028"
+        },
+		{
+            "id": 14,
+            "span": "July - December 2028"
+        },
+		{
+            "id": 15,
+            "span": "January - June 2029"
+        },
+		{
+            "id": 16,
+            "span": "July - December 2029"
+        },
+		{
+            "id": 17,
+            "span": "January - June 2030"
+        },
+		{
+            "id": 18,
+            "span": "July - December 2030"
+        }
+    ],
+    "apvHeadersData":[
+           
+            "DS",
+            "MOPF",
+            "Market Launch",
+            "Market",
+            "Model Series",
+            "Sales Name",
+            "Vehicle Model Designation",
+            "Powertrain",
+            "Transmission",
+            "Transmission Project",
+            "E-drive Engine",
+            "Power(E-drive)",
+            "HV-Battery",
+            "Steering",
+            "Emission Technology",
+            "Exhaust Configuration Combustion",
+            "Test Cycle",
+            "Additional Test Method",
+            "Exhaust Code",
+            "End of production",
+            "Additional Technologies(APV)",
+            "Assembly Sites(MV)",
+            "Comment",
+            "Technical Model Year"
+]
+}

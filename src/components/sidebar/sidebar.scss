@@ -1,0 +1,42 @@
+/** @format */
+.sidebar-container {
+  box-shadow: none !important;
+  .MuiMenuItem-root {
+    padding: 0;
+  }
+
+  .menu-link {
+    text-decoration: none !important;
+    color: inherit !important;
+    display: inline-flex;
+    width: 100%;
+    align-items: center;
+    padding: 15px 10px;
+  }
+
+  .menu-link.active {
+    background: rgba(0, 120, 214, 0.08) !important;
+    border-left: 3px solid;
+  }
+
+  .sidebar-icons {
+    font-size: x-large;
+  }
+
+  .sidebar-menu-item {
+    margin: 0 !important;
+    display: block !important;
+    font-weight: 250 !important;
+    font-size: 18px !important;
+    line-height: 24px !important;
+  }
+
+  .sidebar-box {
+    display: flex;
+    justify-content: space-around;
+    width: 300;
+  }
+  .inner-box {
+    width: "100%";
+  }
+}

@@ -1,0 +1,133 @@
+{
+    "clusters": [
+        {
+            "id": 1,
+            "name": "MY1",
+            "comments": "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+            "additionalDetails": "additionalDetails1",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },
+        {
+            "id": 2,
+            "name": "MY2",
+            "comments": "Lorem ipsum dolor sit amet, consectetur adipisicing elit.Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+            "additionalDetails": "additionalDetails2",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 3,
+            "name": "MY3",
+            "comments": "typicode3",
+            "additionalDetails": "additionalDetails3",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 4,
+            "name": "MY4",
+            "comments": "typicode4",
+            "additionalDetails": "additionalDetails4",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 5,
+            "name": "MY5",
+            "comments": "typicode5",
+            "additionalDetails": "additionalDetails5",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 6,
+            "name": "MY6",
+            "comments": "typicode6",
+            "additionalDetails": "additionalDetails6",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 7,
+            "name": "MY7",
+            "comments": "typicode7",
+            "additionalDetails": "additionalDetails7",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 8,
+            "name": "MY8",
+            "comments": "typicode8",
+            "additionalDetails": "additionalDetails8",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 9,
+            "name": "MY9",
+            "comments": "typicode9",
+            "additionalDetails": "additionalDetails9",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 10,
+            "name": "MY10",
+            "comments": "typicode10",
+            "additionalDetails": "additionalDetails10",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 11,
+            "name": "MY11",
+            "comments": "typicode11",
+            "additionalDetails": "additionalDetails11",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 12,
+            "name": "MY12",
+            "comments": "typicode12",
+            "additionalDetails": "additionalDetails12",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        },{
+            "id": 13,
+            "name": "MY13",
+            "comments": "typicode13",
+            "additionalDetails": "additionalDetails13",
+            "modalYear": "",
+            "modalSeries": "",
+            "market":"",
+            "tags": ["22/1","220","22/1","22/1"]
+        }
+    ],
+    "comments": [
+        {
+            "id": 1,
+            "body": "some comment",
+            "postId": 1
+        }
+    ],
+    "profile": {
+        "name": "typicode"
+    }
+}

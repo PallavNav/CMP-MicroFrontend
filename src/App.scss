@@ -1,0 +1,128 @@
+body, header {
+  padding-right: 0 !important;
+  overflow: auto !important;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.main-section{
+  background: #F4F4F4 !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.apv_wrapper {
+  padding: 25px;
+}
+.date_section {
+  margin-top: 16px;
+}
+.date_section > div {
+  width: 292px;
+}
+
+.market_section {
+  margin: 16px 0px !important;
+  width: 600px;
+}
+.market_section_xs {
+  margin: 16px 0px !important;
+  width: 292px;
+}
+.drop-box {
+  display: flex;
+  gap: 4px !important; 
+  flex-wrap: wrap !important;
+}
+.button_section {
+  margin: 16px 0px !important;
+  width: 600px;
+  text-align: end;
+}
+.button_section_xs {
+  margin: 16px 0px !important;
+  width: 292px;
+  text-align: end;
+}
+.button_section_xs>button:first-child, .button_section>button:first-child{
+  margin-right: 20px;
+  background: #0260ab;
+}
+.button_section_xs>button, .button_section>button{
+  background: #21a330;
+  border-radius: 8px;
+  height: 30px;
+}
+.header {
+  font-weight: 700;
+  font-size: 14px;
+}
+.main-header{
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.show-form {
+  display: block
+}
+.hide-form {
+  display: none
+}
+
+.p-toast-top-right {
+  z-index: 9999999 !important;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.market_section_xs .MuiInputBase-input {
+  max-height: 35px !important;
+  overflow-y: auto !important;
+}
+.market_section_xs .MuiSelect-icon {
+  right : 15px !important;
+}
+
+.layout-main-container {
+  display: flex;
+  background-color: #e6f5ff;
+}
+
+.layout-container {
+  width: 100%;
+  margin: 15px 5px 0 15px;
+  height: 620px;
+}

@@ -1,0 +1,32 @@
+{
+    "marketAttribute": [
+        {
+            "en": "Model Year",
+            "de": "Modelljahr"
+        },
+        {
+            "en": "Model name CHN",
+            "de": "Modellname CHN"
+        },
+        {
+            "en": "Construction type VAN",
+            "de": "Aufbauform VAN"
+        },
+        {
+            "en": "Number of steered axles",
+            "de": "Anzahl der gelenkten Achsen"
+        },
+        {
+            "en": "Special vehicles (Guard, ...)",
+            "de": "Sonderfahrzeuge (Guard, ...)"
+        },
+        {
+            "en": "EE architecture",
+            "de": "EE-Architektur"
+        },
+        {
+            "en": "Vehicle category (M1, N1, M1G, N1G)",
+            "de": "Fahrzeugkategorie (M1, N1, M1G, N1G)"
+        }
+    ]
+}

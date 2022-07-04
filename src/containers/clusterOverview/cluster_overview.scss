@@ -1,0 +1,105 @@
+/** @format */
+
+.display {
+    display: flex;
+    padding-top: 1rem;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    padding-right: 2rem;
+}
+
+.svg_icons {
+  font-size: 1.8rem !important;
+  transform: scale(2.4) !important;
+  padding-top: 2px !important;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 2rem;
+    gap: 1rem;
+    padding-top: 2rem;
+}
+
+.side_padding {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.label_color {
+  color: #0D0D0D;
+}
+
+.pd_1 {
+    padding-top: 1rem;
+}
+
+.heading_caption {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.no_cluster_design {
+    display: flex;
+    text-align: center;
+    width: 100%;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgb(0 0 0 / 20%);
+    transition: 0.3s;
+    width: 22rem;
+    height: 12rem;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    background-color: #FFFAF3 !important;
+    cursor: pointer;
+  }
+  
+  .card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+  }
+  
+  .card_container {
+    padding: 2px 16px;
+  }
+
+  .word_break{
+      word-break: break-all;
+      color: #0D0D0D !important;
+  }
+
+  .text_color {
+      color: #DBDBDB;
+  }
+
+  .card_content{
+    padding: 0rem !important;
+  }
+
+  .btns {
+    height: 2.7rem;
+  }
+
+  .text_filed {
+    width: "20rem";
+    background-color: #fff;
+  }
+
+  .loader {
+    text-align: center;
+  }
+
+  .cluster_name{
+    word-break: break-all;
+  }
+
+  .apv_count {
+    font-weight: bold !important;
+  }
+  

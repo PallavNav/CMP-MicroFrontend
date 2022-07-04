@@ -1,0 +1,83 @@
+.modal_design {
+    top: 48% !important;
+    left: 50% !important;
+    width: 52% !important;
+    height: 48rem !important;
+}
+
+.modal_close_btn {
+    float: right;
+    cursor: pointer;
+    color: #fff !important;
+    background: #000 !important;
+    right: -1rem;
+    top: -1.5rem;
+  }
+
+  .form_design {
+    padding-top: 2rem;
+  }
+
+.suggested_name_design {
+    display: flex;
+    justify-content: space-between;
+}
+
+.suggested_name {
+    width: 20rem;
+}
+
+.text_color {
+    color: #0D0D0D;
+    font-size: 1.5rem;
+}
+
+.suggested_name_display {
+    font-size: large;
+}
+
+.pr_1 {
+    padding-right: 1rem;
+}
+
+.modal_btns {
+    flex-direction: row;
+    grid-gap: 1rem;
+    gap: 1rem;
+    display: flex;
+    padding-top: 2rem;
+}
+
+.form_alignment {
+    margin-left: -0.5rem;  
+}
+
+.textfield_width {
+    width: 30rem !important;
+}
+
+.multiline {
+    width: 40rem !important;
+}
+
+.existing_cluster_name_field {
+    width: 30rem !important;
+    margin-left: 0rem !important;
+}
+
+.display_flex {
+    display: flex;
+}
+
+.checkbox_design {
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+}
+
+.pd-t_checkbox {
+    padding-top: 0.5rem;     
+}
+.text_color_label {
+    font-size: 1.2rem;
+}

@@ -1,25 +1,73 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+/** @format */
+/**
+ * @author Nav Pallav
+ * @Refactored Nav Pallav (From .js to .tsx)
+ * @description first component to load
+ */
+
+import "./App.scss";
+import Grid from "@material-ui/core/Grid";
+import React, { useState, useEffect } from "react";
+import { Routes, Route } from "react-router-dom";
+import axios from "axios";
+import ClusterOverview from "./pages/clusterOverview/cluster_overview";
+import Dashboard from "./pages/dashboard/dashboard";
+import APVOverview from "./pages/apvOverview/apv_overview";
+import ClusterDetails from "./pages/clusterDetails/clusterDetails";
+import APVOverviewPreFilter from "./pages/apvPreFilterView/apv_pre_filter_view";
+import APVOverviewNew from './pages/apvOverviewNew/apv_overview_new'
+import { url } from "./environments/environment";
+import _ from "lodash";
+import { Suspense } from "react";
+import Loader from "./components/loader/Loader";
+import Layout from "./components/layout/layout";
 
 function App() {
+  const [user, setUser] = useState(null);
+  const [error, setError] = useState(null);
+  const [isFilterOverlay, setIsFilterOverlay] = useState(false);
+
+  let isMount = true;
+  useEffect(() => {
+    axios
+      .get(url + "/current-user")
+      .then((response: any) => {
+        if (isMount) {
+          sessionStorage.setItem("user", JSON.stringify(response));
+          setUser(response);
+        }
+      })
+      .catch((error) => {
+        setError(error);
+      });
+    return () => {
+      isMount = false;
+    };
+  }, []);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Suspense fallback={<Loader />}>
+        <Layout />
+        <Grid className="main-section">
+          <Routes>
+            <Route path="/" element={<Dashboard />} />
+            <Route
+              path="/apvPreFilterView"
+              element={<APVOverviewPreFilter parentToChild={isFilterOverlay} />}
+            />
+            <Route path="/apvOverviewNew" element={<APVOverviewNew />} />
+            <Route path="/apvOverview" element={<APVOverview />} />
+            <Route path="/clusterOverview" element={<ClusterOverview />} />
+            <Route
+              path="/clusterOverview/clusterDetails"
+              element={<ClusterDetails />}
+            />
+            {/* <Route path="/clusterOverview/clusterDetails" element={<ClusterDetails />} />              */}
+          </Routes>
+        </Grid>
+      </Suspense>
+    </>
   );
 }
 

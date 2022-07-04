@@ -1,0 +1,72 @@
+
+.MuiPaper-root li {
+  display: block !important;
+  padding-left: 15px!important;
+}
+.MuiTableCell-head{
+white-space: nowrap !important;
+}
+
+// .css-1w1rijm-MuiButtonBase-root-MuiButton-root:hover{
+//   background-color: transparent !important;
+// }
+// .MuiButtonBase-root:hover{
+//   background-color: transparent !important;
+// }
+.MuiPaper-root .MuiPaper-elevation .MuiPaper-rounded .MuiPaper-elevation2 {
+  opacity: 1;
+  transform: none;
+  transition: opacity 266ms cubic-bezier(0.4, 0, 0.2, 1) 0ms, transform 177ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  top: 119px !important;
+  left: 997px !important;
+  transform-origin: 407.7px 37.7px;
+}
+
+.tss-oeo5eo-MUIDataTableToolbar-filterPaper {
+  width: 500px !important;
+}
+
+.MuiGrid-container{
+  display: block !important;
+}
+// div.tss-1fz5efq-MUIDataTableToolbar-left{
+//   width: 50%;
+//   position:relative !important;
+// }
+// div.tss-1ufdzki-MUIDataTableSearch-main {
+//   margin-left:70%;
+//   }
+.additoinalAttributeForMarket
+{
+  background: #00182c!important;
+    color: #fff !important;
+    padding: 8px !important;
+    border-radius: 5px !important;
+    font-weight: 500 !important;
+    font-size: 10px !important;
+    
+}
+.dialog-footer{
+  padding:10px 22px !important;
+  display: inline-block !important;
+}
+.or{
+font-weight: 600 !important;
+padding : 8px;
+text-align: center;
+}
+.MuiDialogTitle-root .css-vvr1xf-MuiDialogContent-root{
+  padding-top: 8px;
+}
+.dialogtitle{
+  display: flex;
+  justify-content: space-between;
+
+}
+.pointer{
+  cursor: pointer;
+}
+.dialogContent
+{
+  padding-top: 8px !important;
+ }

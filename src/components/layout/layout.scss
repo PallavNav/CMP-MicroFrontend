@@ -1,0 +1,17 @@
+.main-container {
+    padding: 10px 10px 0px 10px;
+    width: 100%;
+  }
+  
+  .hide-main {
+    transition: margin-left 0.3s;
+  }
+  
+  .expand-main {
+    transition: margin-left 0.3s;
+    margin-left: 0;
+  }
+  .p-sidebar-left .p-sidebar {
+    width: 20%;
+    height: 100%;
+  }
