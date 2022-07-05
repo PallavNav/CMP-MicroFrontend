@@ -28,18 +28,27 @@ const navigationRoute = SidebarData;
 
 export default function AppSidebar({ sidebarVisible, toggleSidebar }: any) {
   const { t: langTranslate, i18n } = useTranslation();
-  const hideSidebar = () => {
+
+  const onRedirect = (data?:any) => {
     toggleSidebar(false);
-  };
+    if(data){
+      sessionStorage.removeItem("scope");
+      sessionStorage.removeItem("module");
+      sessionStorage.removeItem("selectedModule");
+      const event = new CustomEvent('reLoadDashboard');
+      window.dispatchEvent(event);
+    }
+  }
+
   return (
-    <Sidebar visible={sidebarVisible} onHide={hideSidebar}>
+    <Sidebar visible={sidebarVisible} onHide={onRedirect}>
       <Box className="sidebar-box">
         <div>
           <Box className="inner-box">
             <Paper className="sidebar-container">
               <MenuList>
                 <MenuItem>
-                  <NavLink className="menu-link" to="/">
+                  <NavLink className="menu-link" to="/" onClick={()=>onRedirect('1')}>
                     <ListItemIcon>
                       <DashboardIcon className="sidebar-icons" />
                     </ListItemIcon>
@@ -51,7 +60,7 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar }: any) {
                   </NavLink>
                 </MenuItem>
                 <MenuItem>
-                  <NavLink className="menu-link" to="/apvPreFilterView">
+                  <NavLink className="menu-link" to="/apvPreFilterView" onClick={()=>onRedirect()}>
                     <ListItemIcon>
                       <InfoIcon className="sidebar-icons" />
                     </ListItemIcon>
@@ -63,7 +72,7 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar }: any) {
                   </NavLink>
                 </MenuItem>
                 <MenuItem>
-                  <NavLink className="menu-link" to="/apvOverviewNew">
+                  <NavLink className="menu-link" to="/apvOverviewNew" onClick={()=>onRedirect()}>
                     <ListItemIcon>
                       <InfoIcon className="sidebar-icons" />
                     </ListItemIcon>
@@ -75,7 +84,7 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar }: any) {
                   </NavLink>
                 </MenuItem>
                 <MenuItem>
-                  <NavLink className="menu-link" to="/clusterOverview">
+                  <NavLink className="menu-link" to="/clusterOverview" onClick={()=>onRedirect()}>
                     <ListItemIcon>
                       <GridOnIcon className="sidebar-icons" />
                     </ListItemIcon>
