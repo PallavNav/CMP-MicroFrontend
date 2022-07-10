@@ -6,26 +6,19 @@
  * @additionalNotes Dashboard code goes here
  */
 
-import React from "react";
-import "./dashboard.scss"
 
-type AppState = {}
-type AppProp = {}
+import Loader from "../../components/loader/Loader";
+import React, {useState} from 'react'
 
-class Dashboard extends React.Component<AppProp, AppState> {
-    constructor(props:AppProp) {
-        super(props);
-    }
-
-    render() {
-        return (
+function Dashboard() {
+    const [loading, setLoading] = useState(true);
+  return (
+    <>
         <div>
-            <div>
-                <h2 className="pdl-2">CMP Dashboard</h2>
-            </div>
-        </div>
-        )
-    }
+            <h2 className="pdl-2">CMP Dashboard</h2>
+        </div>   
+    </>
+  )
 }
 
-export default Dashboard;
+export default Dashboard
