@@ -32,9 +32,6 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar }: any) {
   const onRedirect = (data?:any) => {
     toggleSidebar(false);
     if(data){
-      sessionStorage.removeItem("scope");
-      sessionStorage.removeItem("module");
-      sessionStorage.removeItem("selectedModule");
       const event = new CustomEvent('reLoadDashboard');
       window.dispatchEvent(event);
     }
