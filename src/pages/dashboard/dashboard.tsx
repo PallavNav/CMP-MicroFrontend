@@ -7,18 +7,25 @@
  */
 
 
-import Loader from "../../components/loader/Loader";
-import React, {useState} from 'react'
+import "./dashboard.scss";
+import Typography from "@mui/material/Typography";
 
-function Dashboard() {
-    const [loading, setLoading] = useState(true);
+const Dashboard = () => {
   return (
-    <>
-        <div>
-            <h2 className="pdl-2">CMP Dashboard1</h2>
-        </div>   
-    </>
-  )
-}
+    <div
+      style={{
+        background: "#fff",
+        padding: "200px 20px 20px 20px",
+        textAlign: "center",
+        height: "618px",
+      }}
+    >
+      {" "}
+      <Typography variant="h2" gutterBottom component="div">
+         CMP Dashboard
+      </Typography>
+    </div>
+  );
+};
+export default Dashboard;
 
-export default Dashboard
