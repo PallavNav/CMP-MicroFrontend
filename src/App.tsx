@@ -22,23 +22,28 @@ import { Suspense } from "react";
 import Loader from "./components/loader/Loader";
 import Layout from "./components/layout/layout";
 
+//@ts-ignore
 function App() {
   const [user, setUser] = useState(null);
   const [error, setError] = useState(null);
   const [isFilterOverlay, setIsFilterOverlay] = useState(false);
+  const [loading, setLoading] = useState(true);
 
   let isMount = true;
   useEffect(() => {
+    setLoading(true);
     axios
       .get(url + "/current-user")
       .then((response: any) => {
         if (isMount) {
           sessionStorage.setItem("user", JSON.stringify(response));
           setUser(response);
+          setLoading(false);
         }
       })
       .catch((error) => {
         setError(error);
+        setLoading(false);
       });
     return () => {
       isMount = false;
@@ -67,6 +72,11 @@ function App() {
           </Routes>
         </Grid>
       </Suspense>
+      {loading && (
+        <div className="loader">
+          <Loader />
+        </div>
+      )}
     </>
   );
 }

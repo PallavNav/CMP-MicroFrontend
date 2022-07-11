@@ -15,7 +15,7 @@ function Dashboard() {
   return (
     <>
         <div>
-            <h2 className="pdl-2">CMP Dashboard</h2>
+            <h2 className="pdl-2">CMP Dashboard1</h2>
         </div>   
     </>
   )
